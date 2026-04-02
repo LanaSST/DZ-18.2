@@ -1,3 +1,5 @@
+#ifndef COUNTER_H
+#define COUNTER_H
 
 class Counter {
 private:
@@ -5,7 +7,9 @@ private:
 
 public:
     Counter(int counter_);
-    double inc();
-    double dec();
+    void inc();
+    void dec();
     int getCounter();
 };
+
+#endif

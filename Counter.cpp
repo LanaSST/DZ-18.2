@@ -1,14 +1,13 @@
-    
     #include "Counter.h"
     
     Counter::Counter(int counter_) : counter(counter_)
     {};
 
-    double Counter::inc() {
-        return ++counter;
+    void Counter::inc() {
+        ++counter;
     };
-    double Counter::dec() {
-        return --counter;
+    void Counter::dec() {
+        --counter;
     };
     int Counter::getCounter() {
         return counter;
